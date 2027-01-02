@@ -14281,3 +14281,4 @@ Traceback (most recent call last):
   File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/fp/fp.py", line 86, in get
     raise FreeProxyException(
 fp.errors.FreeProxyException: There are no working proxies at this time.
+2027-01-02 16:58:40,738 - __main__ - WARNING - Ambiguous date found: Date 02-01-2027. Using file creation date as tie-breaker.
